@@ -93,6 +93,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
  .hero{padding-bottom:48px}section{padding:48px 0}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.legal .box{max-width:46em}
+.legal h3{font-size:19px;line-height:1.3;margin:30px 0 6px}
+.legal p,.legal li{color:var(--slate);margin:0 0 10px}
+.legal ul{padding-left:20px;margin:0 0 10px}
+.legal a{color:var(--red)}
+.legal .upd{font-size:14px;margin-bottom:22px}
+footer .links{display:flex;gap:20px}
 </style>
 </head>
 <body>
@@ -206,10 +214,113 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
  </div>
 </section>
 
+<section id="terms" class="legal">
+ <div class="wrap"><div class="box">
+  <h2>Terms of Service</h2>
+  <p class="upd">Last updated: December 6, 2026</p>
+
+  <h3>1. About these terms</h3>
+  <p>These terms cover the Stats Chrome extension ("Stats"), its optional paid plan ("Pro") and this website. By installing or using Stats you agree to them. If you do not agree, please uninstall the extension.</p>
+
+  <h3>2. What Stats does</h3>
+  <p>The free version lets you keep a list of YouTube videos with their public numbers, estimated revenue and an Excel export. Pro adds a viral video finder on YouTube, Deep Analysis and Lite Analysis. We may add, change or remove features, and we do not promise the service will always be available or error-free.</p>
+
+  <h3>3. YouTube</h3>
+  <p>Stats uses YouTube API Services. By using Stats you also agree to be bound by the <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube Terms of Service</a>. Stats is independent and is not affiliated with or endorsed by YouTube or Google.</p>
+
+  <h3>4. Pro subscription and payments</h3>
+  <ul>
+   <li>Pro costs <span data-price>$1.99 / month</span> (the price shown at checkout is the one that applies). It is billed monthly in advance and renews automatically until you cancel.</li>
+   <li>Payments are processed by Dodo Payments, which acts as the merchant of record and handles payment, tax and invoicing. We never see your card details.</li>
+   <li>You can cancel at any time through Dodo Payments (see your payment emails) or by contacting us. After you cancel, Pro stays active until the end of the period you already paid for. If a renewal payment fails, Pro may stop until it succeeds.</li>
+   <li>Refund requests are reviewed case by case. Write to us and we will look at it. Dodo Payments' own terms also apply, and nothing here limits rights you have under consumer law.</li>
+   <li>If we change the price, we will say so in advance, and you can cancel before the new price applies to you.</li>
+  </ul>
+
+  <h3>5. License key and daily limits</h3>
+  <p>When you subscribe, Dodo Payments emails you a license key. The key is for your own use. You may use it on your own devices, but please do not publish it, share it with others or resell it. Pro currently allows 3 Deep Analyses and 10 Lite Analyses per day for each license key, shared across your devices. The counters reset every day at midnight Pacific Time. We may change these limits, and we may pause the analysis tools for everyone when the daily capacity of our service providers (for example the YouTube API quota or the AI service) is used up.</p>
+
+  <h3>6. Acceptable use</h3>
+  <p>Please do not misuse Stats. In particular, do not: bypass or tamper with the Pro lock or the daily limits; send automated or bulk requests to our servers outside the extension; reverse engineer our servers to get free access; or use Stats for anything unlawful or in breach of YouTube's terms. We may suspend or revoke a license key that is used this way.</p>
+
+  <h3>7. Estimates and AI suggestions</h3>
+  <p>Revenue figures are estimates based on typical earnings ranges and may differ a lot from what you actually earn. Analysis, titles and recommendations are generated with help from AI and are advice based on public data, not a promise of results. Decisions you make with them are yours.</p>
+
+  <h3>8. Third-party services</h3>
+  <p>Stats depends on services we do not control, such as YouTube, the Chrome Web Store, our AI provider, our hosting providers and Dodo Payments. If one of them changes or stops working, parts of Stats may stop working too.</p>
+
+  <h3>9. No warranty and limit of liability</h3>
+  <p>Stats is provided "as is" and "as available". To the extent the law allows, we are not liable for indirect or consequential losses, including lost revenue, lost views or lost data, and our total liability to you for anything related to Stats is limited to the amount you paid us for Pro in the 12 months before the claim. Nothing in these terms limits liability that cannot be limited by law.</p>
+
+  <h3>10. Changes</h3>
+  <p>We may update these terms. The date at the top shows the latest version. If you keep using Stats after a change, you accept the updated terms.</p>
+
+  <h3>11. Governing law</h3>
+  <p>These terms are governed by the laws of YOUR_COUNTRY, without affecting any mandatory consumer rights you have where you live.</p>
+
+  <h3>12. Contact</h3>
+  <p>Questions about these terms: <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a></p>
+ </div></div>
+</section>
+
+<section id="privacy" class="legal">
+ <div class="wrap"><div class="box">
+  <h2>Privacy Policy</h2>
+  <p class="upd">Last updated: December 6, 2026</p>
+  <p>In short: Stats has no accounts and no ads. We do not sell your data. We collect only what is needed to show your video numbers and to run Pro.</p>
+
+  <h3>1. What stays on your device</h3>
+  <p>Your list of videos, your settings (such as the viral finder switch and revenue options), saved view-count snapshots used for growth charts, saved analysis results (kept for 24 hours) and your Pro status are stored in your browser by the extension. The viral video finder runs in your browser on YouTube pages and does not send what you browse to us.</p>
+
+  <h3>2. What we receive</h3>
+  <ul>
+   <li><b>Free features:</b> the YouTube video IDs you add are sent to our stats server (hosted on Vercel) so it can fetch their public numbers from YouTube. We do not ask for your name, email or any account.</li>
+   <li><b>Pro features:</b> when you use Pro, the extension sends a random install ID (a random code the extension creates; it is not linked to your identity), the ID of the video you analyse and, for Deep and Lite Analysis, up to 30 saved view-count snapshots of that video. Our server then fetches public data about the video and its channel from YouTube and sends it to an AI service (Groq), which writes the analysis. This data includes titles, a short part of the description, tags and public statistics. We do not keep a copy of your reports or of the videos you analysed.</li>
+   <li><b>Payments:</b> Dodo Payments handles your payment and holds your billing details under its own privacy policy. We receive and store your license key, purchase and subscription identifiers, a customer identifier and the subscription status (for example active or cancelled), together with your install ID and how many analyses your license key has used each day. Our database does not store your name or email address.</li>
+   <li><b>Technical data:</b> our hosting providers may log technical request data such as IP address and time for security and operation. We also use your IP address briefly, in memory, to limit abusive request rates.</li>
+   <li><b>If you write to us:</b> we receive your email address and message so we can reply.</li>
+  </ul>
+
+  <h3>3. How we use it</h3>
+  <p>Only to provide Stats: to show your video numbers, to unlock and run Pro, to apply the daily limits, to prevent abuse and to give support. We do not sell or rent your data, do not use it for advertising or profiling, and do not transfer it to others except the service providers below. Stats only uses public YouTube data and does not receive private information from your Google account.</p>
+
+  <h3>4. Service providers</h3>
+  <ul>
+   <li>Google: YouTube API Services, the Chrome Web Store and Chrome sync. Your install ID is also kept in Chrome sync, which means your Google account may copy it to your other Chrome browsers. Google's handling of data is described in the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</li>
+   <li>Groq: the AI service that writes Deep and Lite Analyses.</li>
+   <li>Supabase: our database and Pro servers.</li>
+   <li>Vercel: our stats server.</li>
+   <li>Dodo Payments: payments, taxes and license key delivery.</li>
+  </ul>
+  <p>Each provider handles data under its own privacy policy. Stats follows the Chrome Web Store User Data Policy, including its Limited Use requirements.</p>
+
+  <h3>5. This website</h3>
+  <p>This page is hosted on GitHub Pages. It loads fonts from Google Fonts and may show an embedded YouTube video, so those services can receive your IP address and set their own cookies, as described in Google's privacy policy. We do not run analytics on this page.</p>
+
+  <h3>6. How long we keep data</h3>
+  <p>Data in your browser stays until you remove the extension or clear its data. Our records (license, subscription and usage) are kept as long as needed to run Pro and for our records, and are then deleted. Payment records held by Dodo Payments are kept according to its own rules and legal obligations.</p>
+
+  <h3>7. Your choices and rights</h3>
+  <p>You can delete the data in your browser by removing the extension. You can ask us to see, correct or delete the records we hold about your license by emailing us from the address you paid with and including your license key. Deleting those records ends your Pro access. Depending on where you live you may have further rights under local law, and we will respect them.</p>
+
+  <h3>8. Security</h3>
+  <p>Data is sent over HTTPS and our service keys are stored on the server, never in the extension. No system is completely secure, so we cannot promise absolute protection.</p>
+
+  <h3>9. Children</h3>
+  <p>Stats is not directed at children under 13, and we do not knowingly collect data from them.</p>
+
+  <h3>10. Changes</h3>
+  <p>If we change this policy, we will update the date at the top. Material changes will also be noted on this page.</p>
+
+  <h3>11. Contact</h3>
+  <p>Privacy questions or requests: <a href="mailto:panwarbhupesh3@gmail.com">YOUR_EMAIL@example.com</a></p>
+ </div></div>
+</section>
+
 <footer>
  <div class="wrap">
   <span>Stats is an independent tool. It is not affiliated with or endorsed by YouTube or Google.</span>
-  <a href="https://chromewebstore.google.com/detail/icbnmpnlmaipfilifdebnamcpekbkbdh" rel="noopener">Chrome Web Store</a>
+  <span class="links"><a href="#terms">Terms</a><a href="#privacy">Privacy</a><a href="https://chromewebstore.google.com/detail/icbnmpnlmaipfilifdebnamcpekbkbdh" rel="noopener">Chrome Web Store</a></span>
  </div>
 </footer>
 
